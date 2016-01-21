@@ -1,0 +1,1 @@
+## What algorithm is used in web-clipper
